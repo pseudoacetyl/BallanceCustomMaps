@@ -434,3 +434,14 @@
 | 2026-11-02 | N/A | THREE_BALLS | THREE_BALLS | doyaGu & AI | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=GUWzZlWZdfs) |
 | 2026-11-03 | C140 | 即兴图(正式版) | Improvisational (Gold) | 不药而愈的匿名安慰 | 2 | Technical | [桜埜叶毣](https://www.youtube.com/watch?v=LrnbCuhL8HQ) |
 | 2026-11-07 | C145 | 即兴图(正式版)2 | Improvisational 2 (Gold) | 不药而愈的匿名安慰 | 3 | Technical | [桜埜叶毣](https://www.youtube.com/watch?v=2O1Ifc38WSQ) |
+| 2026-11-11 | C146 | HOPE and HATE | HOPE and HATE | 平衡球录像哥 | 4 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=9doVigkl26Y) |
+| 2026-11-15 | C148 | 261115图 | Map 261115 | 平衡球录像哥 | 1 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=3-GhuiU4DgQ) |
+| 2026-11-18 | C151 | 命悬壹线 | Hanging by a Thread | 不药而愈的匿名安慰 | 5 | Skillogic |  |
+| 2026-11-19 | N/A | Old_World | Old_World | 酷哥80742 | 3 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=vRt5fmhRtHw) |
+| 2026-11-21 | C153 | 二八罗罗辑 | 28 LoLogic | 平衡球录像哥 | 2 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=sNTWKv72hLs) |
+| 2026-11-22 | C156 | 迷乱畸变V1.1 | Chaotic Mutation v1.1 | 小李子623 | 3 | Logical | [桜埜叶毣](https://www.youtube.com/watch?v=KAbQ22GMKy8) |
+| 2026-11-26 | C158 | HOPE and HATE第二季 | HOPE and HATE Season 2 | 平衡球录像哥 | 3 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=WgdWKIlFgGk) |
+| 2026-11-26 | N/A | 摇晃先掉之战 | The Wobble-and-Fall Battle | 平衡球录像哥 | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=Dp3v4Ct0VpY) |
+| 2026-11-28 | N/A | 摇晃先掉之战2 | The Wobble-and-Fall Battle 2 | 平衡球录像哥 | 3 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=Kf-mjq_7fxk) |
+| 2026-11-30 | N/A | 银河系斗作张 | Galactic Showdown | 平衡球录像哥 | 3 | Comprehensive |  |
+| 2026-12-01 | N/A | 261201图 | Map 261201 | 酷哥80742 | 1 | Comprehensive |  |
