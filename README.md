@@ -12,6 +12,10 @@
 
 ## Links and Resources
 
+[**Chinese Ballance Forum**](https://forum.ballance.top) - Chinese Ballance Forum
+
+[**Ballance Community Resource Hub**](https://dl.ballance.top) - One-stop hub for Ballance community maps, mods, backgrounds, textures, and sound effects. Jump right in with just one click using the Rockoon Launcher.
+
 [**Ballance International Discord**](https://discord.gg/hyarMPm) - Join Ballance international discord server for more resource
 
 [**Ballance International Network Disk**](https://mega.nz/#F!CV5SyapR!LbduTW51xmkDO4EDxMfH9w) - This network disk includes many useful resource
