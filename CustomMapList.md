@@ -418,9 +418,12 @@
 | 2026-07-12 | C109 | 伊球晶 | Strive for Excellence | 飘动的雨灵 | 3 | Logical | [桜埜叶毣](https://www.youtube.com/watch?v=6uvQgJOPunY) |
 | 2026-07-17 | C111 | 死与新生 | Death and Rebirth | SomeOne_001 | 2 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=NGeyYxISprY) |
 | 2026-07-19 | C112 | 对号入座 | Find Your Place | 不药而愈的匿名安慰 | 2 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=kpa3Yr9zfzA) |
+| 2026-07-19 | N/A | MFevel02 | MFevel02 | forest \| メッリン |  |  |  |
 | 2026-07-19 | C113 | 岁月长夜V1.1 | The Long Night of Ages v1.1 | 四叶草 (dyethx) | 3 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=UAvmmVzN4Dc) |
 | 2026-07-20 | C114 | Level++ 3 | Level++ 3 | 不药而愈的匿名安慰 & 平衡总统 | 4 | Skillogic | [桜埜叶毣](https://www.youtube.com/watch?v=DkOioVzhwCc) |
+| 2026-07-21 | N/A | MFevel03Fix | MFevel03Fix | forest \| メッリン |  |  |  |
 | 2026-07-23 | C115 | 机关迷阵 | Mechanical Maze | SomeOne_001 | 1 | Racing | [桜埜叶毣](https://www.youtube.com/watch?v=0Lr1_zIU6yU) |
+| 2026-07-24 | N/A | MFevel05 | MFevel05 | forest \| メッリン |  |  |  |
 | 2026-08-01 | C117 | 260801图 | Map 260801 | 小锂电池 | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=bhBiSnmG2ao) |
 | 2026-08-04 | C119 | 明天见 | See You Tomorrow | 不药而愈的匿名安慰 | 2 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=4cKGyTmIMuY) |
 | 2026-08-10 | C120 | 巴伦斯市demo | Ballance City Demo | 平衡四边球 | 1 | Landscape | [桜埜叶毣](https://www.youtube.com/watch?v=ABzZK9HBKBc) |
@@ -431,7 +434,6 @@
 | 2026-10-12 | C134 | Gevel_01 | Gevel_01 | Eureka | 4 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=kBWXb94gvII) |
 | 2026-10-24 | C139 | Level++ 5 | Level++ 5 | 不药而愈的匿名安慰 | 4 | Skillogic | [桜埜叶毣](https://www.youtube.com/watch?v=RYyTLi2tySg) |
 | 2026-11-01 | N/A | 逃离——FG_Example_Level | Escape—FG_Example_Level | Entity_303 | 2 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=cAGvS8cGMns) |
-| 2026-11-02 | N/A | THREE_BALLS | THREE_BALLS | doyaGu & AI | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=P6_Jv1Mgv2M) |
 | 2026-11-03 | C140 | 即兴图(正式版) | Improvisational (Gold) | 不药而愈的匿名安慰 | 2 | Technical | [桜埜叶毣](https://www.youtube.com/watch?v=LrnbCuhL8HQ) |
 | 2026-11-07 | C145 | 即兴图(正式版)2 | Improvisational 2 (Gold) | 不药而愈的匿名安慰 | 3 | Technical | [桜埜叶毣](https://www.youtube.com/watch?v=2O1Ifc38WSQ) |
 | 2026-11-11 | C146 | HOPE and HATE | HOPE and HATE | 平衡球录像哥 | 4 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=9doVigkl26Y) |
@@ -444,21 +446,18 @@
 | 2026-11-26 | N/A | 摇晃先掉之战 | The Wobble-and-Fall Battle | 平衡球录像哥 | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=Dp3v4Ct0VpY) |
 | 2026-11-28 | N/A | 摇晃先掉之战2 | The Wobble-and-Fall Battle 2 | 平衡球录像哥 | 3 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=Kf-mjq_7fxk) |
 | 2026-11-30 | N/A | 银河系斗作张 | Galactic Showdown | 平衡球录像哥 | 1 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=R-GvhxufUgw) |
-| 2026-11-30 | N/A | Hourglass Spire | Hourglass Spire | doyaGu & AI | 1 | Landscape | [桜埜叶毣](https://www.youtube.com/watch?v=D6ZfZVnROzg) |
-| 2026-11-30 | N/A | Skyrail Cross | Skyrail Cross | doyaGu & AI | 3 | Landscape | [桜埜叶毣](https://www.youtube.com/watch?v=VBwusNVGMq8) |
 | 2026-12-01 | N/A | 261201图 | Map 261201 | 酷哥80742 | 3 | Comprehensive |  |
-| 2026-12-01 | N/A | Locksmith Vault | Locksmith Vault | doyaGu & AI | 1 | Puzzle | [桜埜叶毣](https://www.youtube.com/watch?v=FyPg45L80bA) |
 | 2026-12-03 | C163 | 水木清华 | Shuimu Tsinghua | 酷哥80742 | 2 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=PjD00I6OBXI) |
 | 2026-12-05 | C165 | 回环小域 | Little Loop | 不药而愈的匿名安慰 | 3 | Puzzle | [桜埜叶毣](https://www.youtube.com/watch?v=tr9ASGsqXMA) |
 | 2026-12-07 | N/A | 机关节奏测试图 | Mechanical Timing Test | 平衡球录像哥 | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=eRJvEK7C9Os) |
 | 2026-12-07 | C166 | 水木清华2 | Shuimu Tsinghua 2 | 酷哥80742 | 2 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=nJtJNeDTN9c) |
 | 2026-12-10 | N/A | 原版捷俓融合論 | Original Shortcut Fusion Theory | 平衡球录像哥 | 4 | Technical |  |
 | 2026-12-10 | C170 | 在水一方 | By the Waterside | Eureka | 4 | Comprehensive |  |
-| 2026-12-10 | N/A | 星穹仪轨 | Astral Citadel | Jtree & Gemini Neon | 3 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=VfF5tUu4wNs) |
 | 2026-12-11 | N/A | 真·运气图 | True Luck | 平衡球录像哥 | 4 | Technical |  |
-| 2026-12-11 | N/A | Dragonwake | Dragonwake | doyaGu & AI | 1 | Puzzle | [桜埜叶毣](https://www.youtube.com/watch?v=QuNbSk6N9p0) |
 | 2026-12-15 | N/A | 261215图 | Map 261215 | 平衡球录像哥 | 4 | Technical |  |
-| 2026-12-19 | N/A | 【自动图】达里奥是福瑞小萝莉v2 | [Automatic] Dario Is a Furry Little Loli v2 | Sigmoid & GPT-6.3 Astra | 1 | Casual |  |
 | 2026-12-23 | N/A | 全家福3 | Family Portrait 3 | 平衡球录像哥 | 2 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=npApELYcVy4) |
 | 2026-12-23 | C173 | 四海连桥 | Bridges Across the Four Seas | 小李子623, 澈零, 飘动的雨灵, & plAer-2 | 3 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=BXZ_o6shF-U) |
 | 2026-12-23 | C174 | 圣诞小图-261224 | Xmas—261224 | 酷哥80742 | 3 | Logical | [桜埜叶毣](https://www.youtube.com/watch?v=6ZUt_ZULTvo) |
+| 2026-12-26 | N/A | 巨型过山车图+v1 | Giant Roller Coaster Course+ v1 | Sigmoid & GPT-6.3 Astra | 2 | Landscape | [桜埜叶毣](https://www.youtube.com/watch?v=gfu1zaWCbE4) |
+| 2026-12-29 | N/A | 1番出口 | Exit 1 | 是♂不是♀ \| 俊杰大兔子 | 1 | Casual | [桜埜叶毣](https://www.youtube.com/watch?v=9CJbLG7Bbq8) |
+| 2027-01-01 | N/A | Happy 2027 | Happy 2027 | pseudoacetyl | 3 | Comprehensive | [桜埜叶毣](https://www.youtube.com/watch?v=LBgz-lxY8ow) |
