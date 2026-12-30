@@ -2,6 +2,8 @@
 
 [**Custom Map List**](CustomMapList.md)
 
+[**Custom Map List 2**](CustomMapList2.md)
+
 ## Download
 
 [**Custom Maps**](https://mega.nz/folder/ARR3RRBL#kvoVNZVOxbUmpDBUqLUccg)
